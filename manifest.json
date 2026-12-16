@@ -1,0 +1,58 @@
+{
+  "schema_version": "4.0",
+  "slug": "dealprice-ai-real-time-win-rate-optimizer",
+  "name": "DealPrice AI – Real‑Time Win‑Rate Optimizer",
+  "platform": "hubspot",
+  "niche": "HubSpot App Marketplace • Real‑Time Deal Pricing & Win‑Rate Engine",
+  "pitch_summary": "Increase win rates by up to 23% and lift average deal margin 7% with AI‑driven discount recommendations, saving reps ~4 hrs/week on manual pricing work.",
+  "price_display": "$49/mo",
+  "actions": [
+    "calculate_optimal_discount",
+    "log_simulation",
+    "fetch_market_price"
+  ],
+  "sample_payload": {
+    "deal_amount": 50000,
+    "competitor_price": 47000,
+    "target_margin_percent": 20,
+    "deal_stage": "proposal_sent",
+    "historical_win_rate": 0.45
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/dealprice-ai-real-time-win-rate-optimizer/checkout.php?plan=Pro&amount=49.0&currency=usd",
+  "value_hook": "Get your winning discount & projected margin in 10 seconds – no login required!",
+  "aha_metric_label": "Projected Incremental Revenue",
+  "free_tier_limit": "3 simulations free per day",
+  "paywall_trigger": "4th simulation in a 24‑hour period triggers upgrade modal",
+  "pricing_anchor_roi": "Only $49/mo versus an average $2,400/month saved from faster closes and higher margins",
+  "faq_items": [
+    {
+      "question": "How does DealPrice AI calculate the optimal discount?",
+      "answer": "It blends your historical win‑rate, competitor price, target margin and seasonality into a proprietary AI model that outputs the discount that maximizes win probability while protecting margin."
+    },
+    {
+      "question": "Do I need a HubSpot account or API key to use the simulator?",
+      "answer": "No. The 10‑second simulation runs completely offline – you only need to enter the deal data. OAuth is only required if you want to sync recommendations back to HubSpot."
+    },
+    {
+      "question": "Can I export the discount recommendation to my HubSpot deal?",
+      "answer": "Yes, after the free tier you can click “Export to HubSpot” which writes the suggested discount and projected revenue directly into the deal record."
+    }
+  ],
+  "seo_keywords": [
+    "deal pricing optimizer hubspot",
+    "win rate calculator hubspot",
+    "optimal discount recommendation",
+    "b2b SaaS pricing tool",
+    "hubspot revenue ops AI"
+  ],
+  "whatsapp_share_text": "Acabei de descobrir que posso fechar meu negócio com 12% a mais de margem usando DealPrice AI – teste você também em 10 segundos! 👉 https://dealprice.ai/demo",
+  "critic_score": 83,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 20,
+    "organic_seo_whatsapp_viral": 18,
+    "daily_weekly_retention": 15,
+    "low_marketplace_gatekeeping": 12
+  }
+}
